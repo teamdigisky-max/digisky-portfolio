@@ -8,7 +8,7 @@ const ADMIN_PASSWORD = "digisky2026";
 
 const DEFAULT_COPY = {
   work: { tag: "Featured work / selected builds", title: "Our latest projects.", text: "Stores, websites and digital experiences built to look sharp, load fast and give the next click somewhere useful to go." },
-  services: { tag: "Our services", titleA: "Everything you need", titleB: "to grow online.", text: "One studio for the parts that matter most: a stronger website, a better store and marketing that gives people a reason to click." },
+  services: { tag: "Our services", titleA: "Four ways to build", titleB: "a better digital presence.", text: "From a custom Shopify storefront to a complete website transformation, we design and develop digital experiences around your business." },
   faq: { tag: "Shopify development FAQs", title: "Planning a Shopify website?", text: "Clear answers about our Shopify store design and development services.", items: [["What does DigiSky's Shopify website development service include?","DigiSky can help with Shopify storefront design and development, responsive layouts, product and collection setup, navigation, payment and shipping setup assistance, basic SEO structure and launch testing. The exact scope is agreed for each project."],["How much does a Shopify website cost?","Shopify website cost depends on the design, number of pages and products, custom functionality and integrations required. Contact DigiSky with your requirements for a project-specific quote."],["Does DigiSky work with businesses outside India?","Yes. DigiSky works with ambitious brands in India and worldwide on Shopify, ecommerce and custom website projects."],["Can DigiSky customize an existing Shopify theme?","Yes. DigiSky can tailor a Shopify storefront to a brand's products and customer journey, including theme sections, interactions and conversion-focused user experience."]] },
   process: { tag: "Simple process", title: "How it works.", text: "One clear workflow. No mystery handoffs. You always know what happens next." },
   testimonials: { tag: "Client notes", titleA: "Good work.", titleB: "Good people.", text: "Short notes from brands that trusted DigiSky with their website, store or digital growth." },
@@ -29,8 +29,9 @@ function mergeLayout(l) {
 function ensureShape(d) { return { ...d, copy: mergeCopy(d.copy), layout: mergeLayout(d.layout) }; }
 
 const DEFAULT_DATA = {
-  brand: { name: "DigiSky", tagline: "Step Up Digitally", email: "team.digisky@gmail.com", whatsapp: "+919753622101", instagram: "https://www.instagram.com/digisky.world/" },
-  hero: { trustItems: ["Website development", "Shopify & e-commerce", "Conversion-focused marketing"], kicker: "SHOPIFY & WORDPRESS STUDIO", titleA: "Shopify Stores", titleB: "Built To", titleC: "Sell.", description: "DigiSky is a digital marketing and web development agency building Shopify and e-commerce experiences for ambitious brands — from strategy and UX to launch and growth.", images: ["", "", ""] },
+  pageContent: {},
+  brand: { name: "DigiSky", tagline: "Step Up Digitally", email: "team@digisky.info", whatsapp: "+919753622101", instagram: "https://www.instagram.com/digisky.world/" },
+  hero: { trustItems: ["Shopify stores", "WordPress websites", "Custom development"], kicker: "INDEPENDENT WEB DESIGN & DEVELOPMENT STUDIO", titleA: "Digital experiences", titleB: "made to", titleC: "move you forward.", description: "DigiSky designs, builds and transforms Shopify stores, WordPress websites and custom digital experiences for ambitious brands.", visualUrl: "digisky.info", visualCode: "BUILD / DESIGN / GROW", visualCounter: "34+", visualCaption: "PROJECTS DELIVERED", images: ["", "", ""] },
   stats: [["31+", "Projects Delivered"], ["20+", "Happy Clients"], ["4.9/5", "Client Satisfaction"], ["2x", "Average Growth"]],
   pricing: { title: "Shopify Website", price: "\u20B97,500", description: "A polished Shopify storefront designed, configured and made ready to launch — without needing a premium theme.", features: ["Custom homepage design", "Mobile responsive layout", "Product & collection setup", "Navigation, pages & basic policies", "Payment / shipping setup assistance", "Basic SEO structure", "Launch-ready testing"] },
   projects: [{"id": 1, "name": "Aaysa", "industry": "E-commerce", "platform": "Shopify", "description": "E-commerce website designed for a polished, conversion-focused digital experience.", "url": "https://aaysa.store", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://aaysa.store"}, {"id": 2, "name": "Bonglooms", "industry": "Textiles & Fashion", "platform": "Shopify", "description": "Textiles & Fashion website designed for a polished, conversion-focused digital experience.", "url": "https://bonglooms.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://bonglooms.com"}, {"id": 3, "name": "Tattva Elixir", "industry": "Beauty & Wellness", "platform": "Shopify", "description": "Beauty & Wellness website designed for a polished, conversion-focused digital experience.", "url": "https://www.tattvaelixir.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.tattvaelixir.com"}, {"id": 4, "name": "Miraza", "industry": "Fashion E-commerce", "platform": "Shopify", "description": "Fashion E-commerce website designed for a polished, conversion-focused digital experience.", "url": "https://miraza.in", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://miraza.in"}, {"id": 5, "name": "Popout Fashion", "industry": "Fashion Brand", "platform": "Shopify", "description": "Fashion Brand website designed for a polished, conversion-focused digital experience.", "url": "https://popoutfashion.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://popoutfashion.com"}, {"id": 6, "name": "Presquo", "industry": "Premium Brand", "platform": "Shopify", "description": "Premium Brand website designed for a polished, conversion-focused digital experience.", "url": "https://presquo.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://presquo.com"}, {"id": 7, "name": "Dr Aroras", "industry": "Healthcare", "platform": "Website Development", "description": "Healthcare website designed for a polished, conversion-focused digital experience.", "url": "https://www.draroras.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.draroras.com"}, {"id": 8, "name": "Tota Cart", "industry": "E-commerce", "platform": "E-commerce", "description": "E-commerce website designed for a polished, conversion-focused digital experience.", "url": "https://totacart.in", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://totacart.in"}, {"id": 9, "name": "Nitarya", "industry": "Fashion", "platform": "Shopify", "description": "Fashion website designed for a polished, conversion-focused digital experience.", "url": "https://nitarya.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://nitarya.com"}, {"id": 10, "name": "Take A Chef", "industry": "Hospitality", "platform": "Website", "description": "Hospitality website designed for a polished, conversion-focused digital experience.", "url": "https://www.takeachef.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.takeachef.com"}, {"id": 11, "name": "Paivi", "industry": "Fashion", "platform": "Shopify", "description": "Fashion website designed for a polished, conversion-focused digital experience.", "url": "https://www.paivi.in", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.paivi.in"}, {"id": 12, "name": "Maestra Jewellery", "industry": "Luxury Jewellery", "platform": "E-commerce", "description": "Luxury Jewellery website designed for a polished, conversion-focused digital experience.", "url": "https://maestrajewellery.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://maestrajewellery.com"}, {"id": 13, "name": "Equitia", "industry": "Lifestyle", "platform": "Shopify", "description": "Lifestyle website designed for a polished, conversion-focused digital experience.", "url": "https://www.equitia.in", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.equitia.in"}, {"id": 14, "name": "The House of Eraya", "industry": "Fashion", "platform": "Shopify", "description": "Fashion website designed for a polished, conversion-focused digital experience.", "url": "https://www.thehouseoferaya.in", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.thehouseoferaya.in"}, {"id": 15, "name": "The Green Ritual", "industry": "Wellness", "platform": "Shopify", "description": "Wellness website designed for a polished, conversion-focused digital experience.", "url": "https://thegreenritual.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://thegreenritual.com"}, {"id": 16, "name": "Krinks", "industry": "Fashion", "platform": "Shopify", "description": "Fashion website designed for a polished, conversion-focused digital experience.", "url": "https://krinks.in", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://krinks.in"}, {"id": 17, "name": "Acharima Delights", "industry": "Food & Delights", "platform": "E-commerce", "description": "Food & Delights website designed for a polished, conversion-focused digital experience.", "url": "https://acharimaadelights.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://acharimaadelights.com"}, {"id": 18, "name": "RP Paris", "industry": "Luxury Fashion", "platform": "Shopify", "description": "Luxury Fashion website designed for a polished, conversion-focused digital experience.", "url": "https://www.rpparis.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.rpparis.com"}, {"id": 19, "name": "Munchlet", "industry": "Food & Beverage", "platform": "E-commerce", "description": "Food & Beverage website designed for a polished, conversion-focused digital experience.", "url": "https://www.munchlet.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.munchlet.com"}, {"id": 20, "name": "Inkwalkers", "industry": "Art & Creative", "platform": "Website", "description": "Art & Creative website designed for a polished, conversion-focused digital experience.", "url": "https://inkwalkers.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://inkwalkers.com"}, {"id": 21, "name": "Tiara Skin", "industry": "Skincare", "platform": "Shopify", "description": "Skincare website designed for a polished, conversion-focused digital experience.", "url": "https://tiara.skin", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://tiara.skin"}, {"id": 22, "name": "The Premium Basket", "industry": "Premium E-commerce", "platform": "Shopify", "description": "Premium E-commerce website designed for a polished, conversion-focused digital experience.", "url": "https://thepremiumbasket.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://thepremiumbasket.com"}, {"id": 23, "name": "Haus of Jawhar", "industry": "Luxury Fashion", "platform": "Shopify", "description": "Luxury Fashion website designed for a polished, conversion-focused digital experience.", "url": "https://hausofjawhar.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://hausofjawhar.com"}, {"id": 24, "name": "Pancha Bhootani", "industry": "Wellness", "platform": "Shopify", "description": "Wellness website designed for a polished, conversion-focused digital experience.", "url": "https://panchabhootani.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://panchabhootani.com"}, {"id": 25, "name": "Bevy Good", "industry": "Lifestyle", "platform": "Shopify", "description": "Lifestyle website designed for a polished, conversion-focused digital experience.", "url": "https://www.bevygood.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.bevygood.com"}, {"id": 26, "name": "Innocent Fresh", "industry": "Food & Beverage", "platform": "E-commerce", "description": "Food & Beverage website designed for a polished, conversion-focused digital experience.", "url": "https://www.innocentfresh.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.innocentfresh.com"}, {"id": 27, "name": "Rare Blanc", "industry": "Premium Brand", "platform": "Shopify", "description": "Premium Brand website designed for a polished, conversion-focused digital experience.", "url": "https://www.rareblanc.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.rareblanc.com"}, {"id": 28, "name": "Uzvieco Store", "industry": "Lifestyle", "platform": "Shopify", "description": "Lifestyle website designed for a polished, conversion-focused digital experience.", "url": "https://uzviecostore.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://uzviecostore.com"}, {"id": 29, "name": "Alpino Super One", "industry": "Sports & Wellness", "platform": "Shopify", "description": "Sports & Wellness website designed for a polished, conversion-focused digital experience.", "url": "https://alpinosuperone.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://alpinosuperone.com"}, {"id": 30, "name": "The Skin Depth", "industry": "Skincare", "platform": "Shopify", "description": "Skincare website designed for a polished, conversion-focused digital experience.", "url": "https://www.theskindepth.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.theskindepth.com"}, {"id": 31, "name": "Guapha", "industry": "E-commerce", "platform": "E-commerce", "description": "E-commerce website designed for a polished, conversion-focused digital experience.", "url": "https://www.guapha.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.guapha.com"}, {"id": 32, "name": "Swasth Setu", "industry": "Healthcare", "platform": "Website", "description": "Healthcare website designed for a polished, conversion-focused digital experience.", "url": "https://swasthsetu.co.in", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://swasthsetu.co.in"}, {"id": 33, "name": "Drinkyasu", "industry": "Beverage", "platform": "Shopify", "description": "Beverage website designed for a polished, conversion-focused digital experience.", "url": "https://drinkyasu.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://drinkyasu.com"}, {"id": 34, "name": "Planto Store", "industry": "Plant Store", "platform": "Shopify", "description": "Plant Store website designed for a polished, conversion-focused digital experience.", "url": "https://www.plantostore.com", "image": "https://image.thum.io/get/width/1200/crop/760/noanimate/https://www.plantostore.com"}],
@@ -46,7 +47,7 @@ const DEFAULT_DATA = {
   cta: { title: "Have a project in mind?", text: "Let's build something people remember.", button: "Start a project" },
   copy: DEFAULT_COPY,
   layout: { order: SECTION_DEFS.map(s => s[0]), hidden: {} },
-  marqueeItems: ["SHOPIFY", "WEB DEVELOPMENT", "META ADS", "GOOGLE ADS", "AI AUTOMATION", "SEO + CRO", "AD CREATIVES", "CUSTOM CODE"],
+  marqueeItems: ["SHOPIFY STORES", "WORDPRESS WEBSITES", "CUSTOM DEVELOPMENT", "WEBSITE REDESIGNS"],
   proof: { tag: "The numbers don't lie", title: "Big builds. Bigger results.", description: "From Shopify storefronts to custom-coded experiences, the work speaks for itself — and every number is a piece of that story.", labels: ["Projects delivered", "Shopify builds", "Custom-coded", "Client satisfaction"], values: ["34+", "20+", "Custom", "100%"] },
   growthServices: [
     ["META ADS", "Performance campaigns built around the offer, audience and landing experience."],
@@ -75,11 +76,11 @@ const DEFAULT_DATA = {
 
 const PAGE_METADATA = {
   home: {
-    title: "DigiSky | Shopify, E-commerce & Digital Marketing Agency",
-    description: "DigiSky is a digital marketing and web development agency helping brands grow with Shopify websites, e-commerce development, SEO, Meta Ads and conversion-focused digital solutions.",
+    title: "DigiSky | Web Design & Development Studio",
+    description: "DigiSky designs and develops Shopify stores, WordPress websites, custom digital experiences and premium website redesigns.",
     canonical: "https://www.digisky.info/",
-    ogTitle: "DigiSky | Shopify, E-commerce & Digital Marketing Agency",
-    ogDescription: "DigiSky is a digital marketing and web development agency helping brands grow with Shopify websites, e-commerce development, SEO, Meta Ads and conversion-focused digital solutions.",
+    ogTitle: "DigiSky | Web Design & Development Studio",
+    ogDescription: "DigiSky designs and develops Shopify stores, WordPress websites, custom digital experiences and premium website redesigns.",
     ogImage: "https://www.digisky.info/portfolio-reference.png"
   },
   services: {
@@ -87,7 +88,7 @@ const PAGE_METADATA = {
     description: "Explore DigiSky Shopify development, ecommerce website design, Shopify SEO, digital marketing and custom web development services for growing brands.",
     canonical: "https://www.digisky.info/services",
     ogTitle: "DigiSky Services",
-    ogDescription: "Shopify development, ecommerce websites, SEO and digital marketing services built for growing brands.",
+    ogDescription: "Shopify, WordPress, custom development and website redesign services built for growing brands.",
     ogImage: "https://www.digisky.info/portfolio-reference.png"
   },
   "services/shopify-development": {
@@ -217,6 +218,34 @@ const PAGE_METADATA = {
       { to: "/services/custom-web-development", label: "Custom web development" },
       { to: "/services/seo-services", label: "SEO services" }
     ]
+  },
+  "services/wordpress-websites": {
+    title: "WordPress Website Design & Development | DigiSky",
+    description: "Flexible WordPress websites designed and developed around your brand, content and business requirements.",
+    canonical: "https://www.digisky.info/services/wordpress-websites",
+    ogTitle: "WordPress Websites | DigiSky",
+    ogDescription: "Content-friendly WordPress websites with thoughtful design, responsive development and room to grow.",
+    ogImage: "https://www.digisky.info/portfolio-reference.png",
+    heading: "WordPress websites made around your business.",
+    intro: "Flexible, content-friendly websites designed around how your business actually runs. DigiSky brings together considered layouts, easy-to-manage content and responsive development.",
+    highlights: ["Custom WordPress website design", "Responsive pages for mobile and desktop", "Content structure that is easy to manage", "WooCommerce options when online selling is needed", "Performance-minded development"],
+    deliverables: ["Website structure and page planning", "Custom visual design and WordPress build", "Responsive layouts and navigation", "Content setup and essential integrations", "Testing and launch support"],
+    faqs: [{ q: "Can I update my WordPress website myself?", a: "Yes. We structure the site so you can manage regular content updates through WordPress." }, { q: "Can you build a WordPress online store?", a: "Yes. WooCommerce can be used when your project needs product pages, cart and checkout functionality." }],
+    related: [{ to: "/services/custom-web-development", label: "Custom development" }, { to: "/services/website-redesign", label: "Website redesigns" }, { to: "/contact", label: "Contact DigiSky" }]
+  },
+  "services/website-redesign": {
+    title: "Website Redesign Services | DigiSky",
+    description: "Transform an outdated website into a premium, responsive and conversion-ready digital experience.",
+    canonical: "https://www.digisky.info/services/website-redesign",
+    ogTitle: "Website Redesigns | DigiSky",
+    ogDescription: "A clearer, more premium website experience built around your brand and customer journey.",
+    ogImage: "https://www.digisky.info/portfolio-reference.png",
+    heading: "A better website starts with a better experience.",
+    intro: "Transform an outdated website into a premium, conversion-ready digital experience. We rethink structure, visual design and user journeys while keeping the needs of your business in focus.",
+    highlights: ["Modern visual direction and typography", "Clearer page structure and navigation", "Mobile-first responsive layouts", "Improved calls to action and enquiry paths", "Performance and usability improvements"],
+    deliverables: ["Review of the existing website", "Updated sitemap and page structure", "Redesigned key pages", "Responsive implementation and content migration", "Pre-launch testing and handover"],
+    faqs: [{ q: "Can you redesign my existing website without changing its platform?", a: "In many cases, yes. We first review the current platform and requirements, then recommend whether to improve the existing setup or rebuild specific parts." }, { q: "Will the redesigned website work on mobile?", a: "Yes. Responsive behaviour across mobile, tablet and desktop is part of the redesign process." }],
+    related: [{ to: "/services/shopify-development", label: "Shopify stores" }, { to: "/services/wordpress-websites", label: "WordPress websites" }, { to: "/contact", label: "Contact DigiSky" }]
   },
   "services/custom-web-development": {
     title: "Custom Website Development Agency | DigiSky",
@@ -514,108 +543,78 @@ function SeoMeta() {
   useEffect(() => {
     const routePath = normalizePath(location.pathname);
     const key = routePath === "/" ? "home" : routePath.replace(/^\//, "");
-    applySeo(PAGE_METADATA[key] || PAGE_METADATA.home);
+    const base = PAGE_METADATA[key] || PAGE_METADATA.home;
+    let edits = {}; try { edits = JSON.parse(localStorage.getItem("digisky_data") || "{}").pageContent?.[key] || {}; } catch {}
+    applySeo({ ...base, title: edits.seoTitle || base.title, description: edits.seoDescription || base.description });
   }, [location.pathname]);
   return null;
 }
 
+function PageFrame({ children }) {
+  const [siteData, setSiteData] = useState(() => loadData());
+  useEffect(() => { let live = true; fetchRemoteData().then(remote => { if (live && remote) { const merged = { ...loadData(), ...remote, pageContent: { ...(remote.pageContent || {}) } }; localStorage.setItem("digisky_data", JSON.stringify(merged)); setSiteData(merged); } }).catch(() => {}); return () => { live = false; }; }, []);
+  return <div className="inner-page-frame"><Header data={siteData}/>{children}<footer className="inner-page-footer"><div><Link className="footer-wordmark" to="/"><img src="/logo.png" alt=""/><span>DigiSky</span></Link><p>Step Up Digitally. Websites and digital experiences built for growing brands.</p></div><div className="inner-footer-links"><Link to="/">Home</Link><Link to="/services">Services</Link><Link to="/work">Work</Link><Link to="/about">About</Link><Link to="/contact">Contact</Link></div><small>© 2026 DigiSky. All rights reserved.</small></footer></div>;
+}
+
+function PageHeroVisual({ variant = "services" }) {
+  const serviceMap = {
+    "shopify-development": { tag: "ECOMMERCE", title: "A store built to sell.", chips: ["PRODUCTS", "CART", "CHECKOUT"], mark: "S" },
+    "wordpress-websites": { tag: "WORDPRESS", title: "Content with room to grow.", chips: ["PAGES", "STORIES", "CONTROL"], mark: "W" },
+    "custom-web-development": { tag: "DEVELOPMENT", title: "Made beyond templates.", chips: ["CODE", "SYSTEMS", "SPEED"], mark: "{ }" },
+    "website-redesign": { tag: "REDESIGN", title: "A sharper first impression.", chips: ["CLARITY", "CRAFT", "CONVERSION"], mark: "↗" }
+  };
+  const service = serviceMap[variant] || serviceMap["shopify-development"];
+  if (variant === "work" || variant === "portfolio") return <div className="inner-page-hero-visual art-work" aria-label="A preview of selected DigiSky projects"><div className="work-art-caption">SELECTED DIGITAL BUILDS <b>2024—26</b></div><div className="work-art-window work-art-back"><span>01 / ECOMMERCE</span><strong>Everyday<br/><em>essentials.</em></strong><i/></div><div className="work-art-window work-art-front"><span>02 / BRAND EXPERIENCE</span><strong>Made to<br/><em>stand out.</em></strong><div className="work-art-bars"><i/><i/><i/></div></div><div className="work-art-index">01 <span>—</span> 34</div><div className="work-art-stamp">REAL<br/>WORK<span>↗</span></div></div>;
+  if (variant === "about") return <div className="inner-page-hero-visual art-about" aria-label="DigiSky approach: think, make and move forward"><div className="about-art-ring ring-a"/><div className="about-art-ring ring-b"/><div className="about-art-center"><span>OUR POINT OF VIEW</span><strong>Think<br/><em>different.</em></strong><b>✳</b></div><div className="about-art-word word-a">THINK</div><div className="about-art-word word-b">MAKE</div><div className="about-art-word word-c">MOVE</div><div className="about-art-note">SMALL STUDIO · BIG INTENT</div></div>;
+  if (variant === "contact") return <div className="inner-page-hero-visual art-contact" aria-label="Contact DigiSky to discuss a project"><div className="contact-art-glow"/><div className="contact-art-card"><div className="contact-art-top"><i/><i/><i/><span>NEW CONVERSATION</span></div><div className="contact-art-message"><small>DIGISKY TEAM</small><strong>Good ideas<br/>start with a <em>hello.</em></strong></div><div className="contact-art-reply">Tell us what you're planning <b>↗</b></div></div><div className="contact-art-orbit orbit-a"/><div className="contact-art-orbit orbit-b"/><span className="contact-art-side">LET'S MAKE IT HAPPEN</span></div>;
+  if (variant === "services") return <div className="inner-page-hero-visual art-services" aria-label="Four DigiSky digital services"><div className="services-art-heading"><span>THE RIGHT TOOLS</span><strong>One studio.<br/><em>Four ways forward.</em></strong></div><div className="services-art-card card-shopify"><b>01</b><span>ECOMMERCE</span><strong>Shopify stores</strong><i>↗</i></div><div className="services-art-card card-wordpress"><b>02</b><span>WEBSITES</span><strong>WordPress</strong><i>✳</i></div><div className="services-art-card card-custom"><b>03</b><span>DEVELOPMENT</span><strong>Custom code</strong><i>{ }</i></div><div className="services-art-card card-redesign"><b>04</b><span>CONVERSION</span><strong>Redesigns</strong><i>↗</i></div><div className="services-art-orbit"/></div>;
+  return <div className={`inner-page-hero-visual art-service art-${variant}`} aria-label={`${service.tag} service visual`}><div className="service-art-grid"/><div className="service-art-main"><span>{service.tag} / DIGISKY</span><strong>{service.title}</strong><b>{service.mark}</b></div><div className="service-art-chips">{service.chips.map((chip,index)=><span key={chip}><i>0{index+1}</i>{chip}<b>↗</b></span>)}</div><div className="service-art-orbit"/><div className="service-art-foot">DESIGNED WITH INTENT · BUILT TO LAST</div></div>;
+}
+
+function PageHero({ eyebrow = "DIGISKY STUDIO", title, intro, action = true, variant = "services" }) {
+  const pageEdit = loadData().pageContent?.[variant] || {};
+  const shownTitle = pageEdit.title || title;
+  const shownIntro = pageEdit.intro || intro;
+  const shownEyebrow = pageEdit.eyebrow || eyebrow;
+  return <section className={`inner-page-hero inner-hero-${variant}`}><div className="inner-page-hero-copy"><span className="tag-chip">{shownEyebrow}</span><h1>{shownTitle}</h1><p>{shownIntro}</p>{action && <div className="hero-actions"><Link className="pill-button" to="/contact">Start a project <CtaArrow/></Link><Link className="text-link" to="/work">Explore our work</Link></div>}</div><PageHeroVisual variant={variant}/></section>;
+}
+
 function GenericPage({ pageKey, heroTitle, introduction, points, deliverables, faqs, relatedLinks }) {
+  const pageEdit = loadData().pageContent?.[pageKey] || {};
+  points = pageEdit.points || (pageEdit.pointsText ? pageEdit.pointsText.split("\n").map(x=>x.trim()).filter(Boolean) : points); deliverables = pageEdit.deliverables || (pageEdit.deliverablesText ? pageEdit.deliverablesText.split("\n").map(x=>x.trim()).filter(Boolean) : deliverables); faqs = pageEdit.faqs || (pageEdit.faqsText ? pageEdit.faqsText.split("\n").map(line=>{ const [q,...a]=line.split("|"); return { q:q.trim(), a:a.join("|").trim() }; }).filter(x=>x.q && x.a) : faqs);
   const waMessage = "Hi DigiSky, I want to discuss a digital project.";
-  return (
-    <div className="seo-page-shell">
-      <div className="seo-page-hero">
-        <div className="seo-page-copy">
-          <span className="tag-chip">DigiSky</span>
-          <h1>{heroTitle}</h1>
-          <p>{introduction}</p>
-          <div className="hero-actions">
-            <a className="pill-button" href={waLink("+919753622101", waMessage)} target="_blank" rel="noreferrer">Start a project</a>
-            <Link className="text-link" to="/services">Explore services</Link>
-          </div>
-        </div>
-      </div>
-      <div className="seo-page-content">
-        <section className="seo-details">
-          <h2>{pageKey && PAGE_METADATA[pageKey]?.sectionHeadings?.[0] || "What this service includes"}</h2>
-          <ul>{points.map((point) => <li key={point}>{point}</li>)}</ul>
-        </section>
-        <section className="seo-details">
-          <h2>{pageKey && PAGE_METADATA[pageKey]?.sectionHeadings?.[1] || "Deliverables"}</h2>
-          <ul>{deliverables.map((item) => <li key={item}>{item}</li>)}</ul>
-        </section>
-        <section className="seo-details">
-          <h2>{pageKey && PAGE_METADATA[pageKey]?.sectionHeadings?.[2] || "FAQs"}</h2>
-          <div className="faq-list">
-            {faqs.map((faq) => (
-              <article key={faq.q}>
-                <h3>{faq.q}</h3>
-                <p>{faq.a}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-        <section className="seo-details">
-          <h2>Related services</h2>
-          <div className="seo-related-links">
-            {relatedLinks.map((link) => (
-              <Link key={link.to} to={link.to}>{link.label}</Link>
-            ))}
-          </div>
-        </section>
-      </div>
-      <div className="seo-page-cta">
-        <h2>Talk to DigiSky</h2>
-        <p>Build a smarter ecommerce or digital presence with a team that focuses on clarity, speed and conversion.</p>
-        <a className="pill-button light" href={waLink("+919753622101", waMessage)} target="_blank" rel="noreferrer">Discuss your project</a>
-      </div>
-    </div>
-  );
+  return <PageFrame><main className="inner-page-main"><PageHero eyebrow="DIGITAL SERVICES" title={heroTitle} intro={introduction} variant={pageKey}/><div className="inner-page-content"><section className="inner-info-grid"><article className="inner-info-card"><span>01 / WHAT WE DO</span><h2>{pageKey && PAGE_METADATA[pageKey]?.sectionHeadings?.[0] || "What this service includes"}</h2><ul>{points.map(point=><li key={point}>{point}</li>)}</ul></article><article className="inner-info-card"><span>02 / THE DETAILS</span><h2>{pageKey && PAGE_METADATA[pageKey]?.sectionHeadings?.[1] || "Project deliverables"}</h2><ul>{deliverables.map(item=><li key={item}>{item}</li>)}</ul></article></section><section className="inner-faq"><span className="tag-chip">GOOD TO KNOW</span><h2>Questions, answered.</h2><div className="faq-list">{faqs.map(faq=><article key={faq.q}><h3>{faq.q}</h3><p>{faq.a}</p></article>)}</div></section><section className="inner-related"><h2>Explore more</h2><div className="seo-related-links">{relatedLinks.map(link=><Link key={link.to} to={link.to}>{link.label} ↗</Link>)}</div></section></div><div className="inner-page-cta"><span>HAVE SOMETHING IN MIND?</span><h2>Let's make your next move a good one.</h2><p>Tell us what you're building. We'll help you figure out the right next step.</p><a className="pill-button light" href={waLink("+919753622101",waMessage)} target="_blank" rel="noreferrer">Discuss your project <CtaArrow/></a></div></main></PageFrame>;
 }
 
 function ServicePage({ pageKey }) {
   const page = PAGE_METADATA[pageKey] || PAGE_METADATA.home;
-  return (
-    <GenericPage
-      pageKey={pageKey}
-      heroTitle={page.heading || page.title}
-      introduction={page.intro || page.description}
-      points={page.highlights || []}
-      deliverables={page.deliverables || []}
-      faqs={page.faqs || []}
-      relatedLinks={page.related || []}
-    />
-  );
+  return <GenericPage pageKey={pageKey} heroTitle={page.heading || page.title} introduction={page.intro || page.description} points={page.highlights || []} deliverables={page.deliverables || []} faqs={page.faqs || []} relatedLinks={page.related || []}/>;
+}
+
+function WorkPage() {
+  const [projects, setProjects] = useState(() => loadData().projects || DEFAULT_DATA.projects);
+  const [activeFilter, setActiveFilter] = useState("All");
+  useEffect(() => { let live = true; fetchRemoteData().then(remote => { if (live && Array.isArray(remote?.projects)) setProjects(remote.projects.map((project,index)=>({...project,image:project.image || makeThumb(project,index)}))); }).catch(()=>{}); return ()=>{live=false;}; }, []);
+  const categories = ["All", ...Array.from(new Set(projects.map(projectCategory).filter(Boolean).filter(x=>x!=="All")))];
+  const visible = activeFilter === "All" ? projects : projects.filter(project=>projectCategory(project)===activeFilter);
+  return <PageFrame><main className="inner-page-main work-page-main"><PageHero eyebrow="SELECTED BUILDS / 01—34" title={<>Good work. <em>Real brands.</em></>} intro="A closer look at the stores, websites and digital experiences we've helped bring to life." variant="work"/><section className="inner-page-content work-index"><div className="work-index-head"><div><span className="tag-chip">THE PORTFOLIO</span><h2>Selected work<span>.</span></h2></div><p>{projects.length}+ projects and counting. Choose a category to explore.</p></div><div className="project-filters" role="group" aria-label="Filter projects">{categories.map(category=><button key={category} className={activeFilter===category?"active":""} onClick={()=>setActiveFilter(category)}>{category}</button>)}</div><div className="inner-project-grid">{visible.map((project,index)=><ProjectCard key={`${project.id||project.name}-${index}`} project={project} index={index}/>)}</div></section><div className="inner-page-cta"><span>YOUR BRAND COULD BE NEXT</span><h2>Let's build something worth showing.</h2><Link className="pill-button light" to="/contact">Start a project <CtaArrow/></Link></div></main></PageFrame>;
 }
 
 function LandingPage({ pageKey }) {
   const page = PAGE_METADATA[pageKey] || PAGE_METADATA.home;
-  return (
-    <div className="seo-page-shell">
-      <div className="seo-page-hero">
-        <div className="seo-page-copy">
-          <span className="tag-chip">DigiSky</span>
-          <h1>{page.heading || page.title}</h1>
-          <p>{page.intro || page.description}</p>
-          <div className="hero-actions">
-            <a className="pill-button" href={waLink("+919753622101", "Hi DigiSky, I want to start a project.")} target="_blank" rel="noreferrer">Start a project</a>
-            <Link className="text-link" to="/services">View services</Link>
-          </div>
-        </div>
-      </div>
-      <div className="seo-page-content">
-        <section className="seo-details">
-          <h2>Key focus areas</h2>
-          <ul>{(page.highlights || []).map((point) => <li key={point}>{point}</li>)}</ul>
-        </section>
-        <section className="seo-details">
-          <h2>Related pages</h2>
-          <div className="seo-related-links">
-            {(page.related || []).map((link) => <Link key={link.to} to={link.to}>{link.label}</Link>)}
-          </div>
-        </section>
-      </div>
-    </div>
-  );
+  const [siteData, setSiteData] = useState(() => loadData());
+  useEffect(() => {
+    let active = true;
+    fetchRemoteData().then(remote => {
+      if (active && remote) setSiteData(prev => ({ ...prev, ...remote, brand: { ...prev.brand, ...(remote.brand || {}) }, about: { ...prev.about, ...(remote.about || {}) } }));
+    }).catch(() => {});
+    return () => { active = false; };
+  }, []);
+  if (pageKey === "work" || pageKey === "portfolio") return <WorkPage/>;
+  if (pageKey === "services") return <PageFrame><main className="inner-page-main"><PageHero eyebrow="WHAT WE DO" title={<>Four services. <em>One focused studio.</em></>} intro="Thoughtful design and development for brands that want a stronger digital presence." variant="services"/><section className="inner-page-content services-index"><div className="work-index-head"><div><span className="tag-chip">OUR SERVICES</span><h2>What we do<span>.</span></h2></div><p>Choose the right starting point. Every project is shaped around your brand, customers and goals.</p></div><div className="service-link-grid">{(siteData.services || []).map((item,index)=>{const paths=["/services/shopify-development","/services/wordpress-websites","/services/custom-web-development","/services/website-redesign"];return <Link className="service-link-card" to={paths[index] || "/contact"} key={`${item[0]}-${index}`}><span>0{index+1}</span><h3>{item[0]}</h3><p>{item[1]}</p><b>↗</b><small className="service-card-action">Explore service</small></Link>;})}</div><div className="services-process-strip"><article><b>01</b><div><strong>Start with clarity</strong><p>We understand your brand, customers and the job your website needs to do.</p></div></article><article><b>02</b><div><strong>Design with purpose</strong><p>Every page is shaped around a clear message and an easy customer journey.</p></div></article><article><b>03</b><div><strong>Build for the next step</strong><p>We test the details and prepare your experience for a confident launch.</p></div></article></div></section><div className="inner-page-cta"><span>NOT SURE WHERE TO START?</span><h2>Tell us what you want to achieve.</h2><Link className="pill-button light" to="/contact">Let's talk <CtaArrow/></Link></div></main></PageFrame>;
+  if (pageKey === "contact") return <PageFrame><main className="inner-page-main"><PageHero eyebrow="LET'S TALK" title={<>Have a good one. <em>Let's build it.</em></>} intro="Tell us a little about your project. We'll get back to you with a clear next step." action={false} variant="contact"/><section className="inner-page-content contact-layout"><div className="contact-copy"><span className="tag-chip">GET IN TOUCH</span><h2>Start a conversation.</h2><p>Whether you're launching a new store, improving an existing website or planning your next campaign, we'd love to hear what you're working on.</p><a href={`mailto:${siteData.brand.email || "team@digisky.info"}`}>{siteData.brand.email || "team@digisky.info"} ↗</a><a href={siteData.brand.instagram || "https://www.instagram.com/digisky.world/"} target="_blank" rel="noreferrer">Instagram ↗</a></div><div className="contact-action-card"><span>READY WHEN YOU ARE</span><h3>Let's talk about your project.</h3><p>Share your goals, timeline and what you need help with.</p><a className="pill-button" href={waLink(siteData.brand.whatsapp || "+919753622101","Hi DigiSky, I want to discuss a project.")} target="_blank" rel="noreferrer">Chat on WhatsApp <CtaArrow/></a><a className="text-link" href={`mailto:${siteData.brand.email || "team@digisky.info"}`}>Send an email instead</a></div></section></main></PageFrame>;
+  if (pageKey === "about") return <PageFrame><main className="inner-page-main"><PageHero eyebrow="A SMALL STUDIO WITH BIG IDEAS" title={<>We make digital <em>feel simple.</em></>} intro={siteData.about?.text || page.intro || page.description} variant="about"/><section className="inner-page-content about-page-content"><div><span className="tag-chip">ABOUT DIGISKY</span><h2>{siteData.about?.titleA || "Small studio."} <em>{siteData.about?.titleB || "Big digital thinking."}</em></h2></div><div><p>{siteData.about?.text || "DigiSky is a digital studio helping ambitious brands show up better online. We bring design, development and digital thinking together to make websites and ecommerce experiences that are clear, useful and memorable."}</p><p>We keep the process collaborative and practical: clear communication, thoughtful design decisions, careful development and a launch that feels organised. The goal is not to add complexity. It is to make your digital presence work harder for your business.</p><ul>{(siteData.about?.points || ["Senior-level thinking on every project","Built for speed, clarity and conversion","A partner after launch, not just before"]).map(item=><li key={item}>{item}</li>)}</ul></div></section><section className="inner-page-content about-principles"><div className="about-principle-intro"><span className="tag-chip">HOW WE THINK</span><h2>Good digital work is <em>felt in the details.</em></h2><p>We bring the right mix of creative thinking and practical execution to every build.</p></div><div className="about-principle-grid"><article><span>01 / CLARITY</span><h3>Make it easy to understand.</h3><p>Clear messaging and thoughtful structure help visitors understand what you offer and where to go next.</p></article><article><span>02 / CRAFT</span><h3>Make every detail count.</h3><p>Responsive layouts, considered typography and purposeful interactions make a brand feel consistent.</p></article><article><span>03 / PARTNERSHIP</span><h3>Build together, not in a silo.</h3><p>We work closely with you, explain decisions and keep the next step visible throughout the project.</p></article></div></section><div className="inner-page-cta"><span>LET'S MAKE SOMETHING BETTER</span><h2>Have a project in mind?</h2><p>Tell us what you want to build. We will help shape a clear plan for the next step.</p><Link className="pill-button light" to="/contact">Meet DigiSky <CtaArrow/></Link></div></main></PageFrame>;
+  return <PageFrame><main className="inner-page-main"><PageHero title={page.heading || page.title} intro={page.intro || page.description} variant={pageKey}/><section className="inner-page-content"><h2>Coming soon</h2><p>New insights from DigiSky are on the way.</p></section></main></PageFrame>;
 }
 
 
@@ -872,6 +871,12 @@ function DigiSkyAssistant({ data }) {
   );
 }
 
+function FloatingWhatsApp({ data }) {
+  const number = data?.brand?.whatsapp || "+919753622101";
+  const href = waLink(number, "Hi DigiSky, I would like to discuss a project.");
+  return <a className="digisky-whatsapp-float" href={href} target="_blank" rel="noreferrer" aria-label="Chat with DigiSky on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.02 3.2A12.55 12.55 0 0 0 5.25 22.2L3.5 28.6l6.55-1.72A12.6 12.6 0 1 0 16.02 3.2Zm0 22.95c-1.95 0-3.86-.52-5.52-1.51l-.4-.24-3.89 1.02 1.04-3.79-.26-.41a10.3 10.3 0 1 1 9.03 4.93Zm5.65-7.72c-.31-.16-1.84-.91-2.12-1.02-.29-.1-.49-.16-.7.16-.2.31-.8 1.02-.98 1.23-.18.2-.36.23-.67.08-.31-.16-1.3-.48-2.48-1.53-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.36.46-.54.15-.18.2-.31.31-.51.1-.21.05-.39-.03-.54-.08-.16-.7-1.69-.96-2.31-.25-.6-.5-.52-.69-.53h-.59c-.2 0-.54.08-.82.39-.28.31-1.08 1.05-1.08 2.56s1.1 2.97 1.26 3.18c.15.2 2.17 3.31 5.26 4.64.74.32 1.32.51 1.77.65.74.23 1.41.2 1.94.12.59-.09 1.84-.75 2.1-1.48.26-.72.26-1.33.18-1.46-.08-.13-.28-.2-.59-.36Z"/></svg><span>Chat with us</span><i/></a>;
+}
+
 function AppRoutes() {
   const location = useLocation();
   const routeKey = normalizePath(location.pathname) === "/" ? "home" : normalizePath(location.pathname).replace(/^\//, "");
@@ -902,6 +907,8 @@ function AppRoutes() {
         <Route path="/services/shopify-website-redesign" element={<ServicePage pageKey="services/shopify-website-redesign" />} />
         <Route path="/services/shopify-seo" element={<ServicePage pageKey="services/shopify-seo" />} />
         <Route path="/services/ecommerce-development" element={<ServicePage pageKey="services/ecommerce-development" />} />
+        <Route path="/services/wordpress-websites" element={<ServicePage pageKey="services/wordpress-websites" />} />
+        <Route path="/services/website-redesign" element={<ServicePage pageKey="services/website-redesign" />} />
         <Route path="/services/custom-web-development" element={<ServicePage pageKey="services/custom-web-development" />} />
         <Route path="/services/seo-services" element={<ServicePage pageKey="services/seo-services" />} />
         <Route path="/services/digital-marketing" element={<ServicePage pageKey="services/digital-marketing" />} />
@@ -910,9 +917,10 @@ function AppRoutes() {
         <Route path="/services/meta-ads" element={<ServicePage pageKey="services/meta-ads" />} />
         <Route path="/about" element={<LandingPage pageKey="about" />} />
         <Route path="/contact" element={<LandingPage pageKey="contact" />} />
-        <Route path="/work" element={<LandingPage pageKey="work" />} />
-        <Route path="/portfolio" element={<LandingPage pageKey="portfolio" />} />
+        <Route path="/work" element={<WorkPage />} />
+        <Route path="/portfolio" element={<WorkPage />} />
         <Route path="/blog" element={<LandingPage pageKey="blog" />} />
+        <Route path="*" element={<Navigate replace to="/" />} />
       </Routes>
     </>
   );
@@ -941,6 +949,7 @@ function loadData() {
       shopify: { ...DEFAULT_DATA.shopify, ...(saved.shopify || {}) },
       why: { ...DEFAULT_DATA.why, ...(saved.why || {}) },
       footer: { ...DEFAULT_DATA.footer, ...(saved.footer || {}) },
+      pageContent: { ...(saved.pageContent || {}) },
       marqueeItems: Array.isArray(saved.marqueeItems) && saved.marqueeItems.length ? saved.marqueeItems : DEFAULT_DATA.marqueeItems,
       growthServices: Array.isArray(saved.growthServices) && saved.growthServices.length ? saved.growthServices : DEFAULT_DATA.growthServices,
       categories: (Array.isArray(saved.categories) && saved.categories.length ? saved.categories : DEFAULT_DATA.categories).filter(category => category !== "E-commerce"),
@@ -970,12 +979,22 @@ async function saveData(data) {
     projects: (data.projects || []).map((project, index) => normalizeProjectThumbnail(project, index)),
   };
   localStorage.setItem("digisky_data", JSON.stringify(normalized));
-  const { error } = await supabase.from("site_content").upsert({
-    id: "homepage",
-    content: normalized,
-    updated_at: new Date().toISOString(),
-  });
-  if (error) throw error;
+  try {
+    const { error } = await supabase.from("site_content").upsert({
+      id: "homepage",
+      content: normalized,
+      updated_at: new Date().toISOString(),
+    });
+    if (error) throw error;
+    localStorage.removeItem("digisky_local_override");
+    return { remoteSaved: true };
+  } catch (error) {
+    // Local edits remain usable on this browser even if the Supabase table policy
+    // has not yet been configured. The admin displays a clear local-only warning.
+    localStorage.setItem("digisky_local_override", "1");
+    console.warn("DigiSky content saved locally; Supabase sync needs attention:", error.message);
+    return { remoteSaved: false, error };
+  }
 }
 
 const WORK_PREVIEW_COUNT = 9;
@@ -998,6 +1017,9 @@ async function uploadThumbnail(file, projectId, folder = "projects") {
 }
 
 async function fetchRemoteData() {
+  // If this browser has a local save because Supabase permissions are not configured,
+  // keep using that edited content instead of overwriting it with older remote data.
+  if (localStorage.getItem("digisky_local_override") === "1") return null;
   const { data, error } = await supabase
     .from("site_content")
     .select("content")
@@ -1238,23 +1260,22 @@ function Header({ data }) {
     window.addEventListener("resize", onScroll);
     return () => { window.removeEventListener("scroll", onScroll); window.removeEventListener("resize", onScroll); };
   }, []);
-  const go = id => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-  const navigate = id => { go(id); setMenuOpen(false); };
+  const closeMenu = () => setMenuOpen(false);
   return (
     <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
       <div className="scroll-progress-track"><div className="scroll-progress-bar" style={{ width: `${scrollPct}%` }} /></div>
       <div className="site-header-in">
-        <a className="brand" href="#top" onClick={(e)=>{e.preventDefault(); go("top")}}>
+        <Link className="brand" to="/" onClick={closeMenu}>
           <span className="term-dots" aria-hidden="true"><i/><i/><i/></span>
           <img src="/logo.png" alt="DigiSky logo" />
           <span>{data.brand.name}</span>
-        </a>
+        </Link>
         <nav className={menuOpen ? "open" : ""}>
-          <button onClick={()=>navigate("top")}>Home</button>
-          <button onClick={()=>navigate("services")}>Services</button>
-          <button onClick={()=>navigate("work")}>Work</button>
-          <button onClick={()=>navigate("about")}>About</button>
-          <button onClick={()=>navigate("contact")}>Contact</button>
+          <Link to="/" onClick={closeMenu}>Home</Link>
+          <Link to="/services" onClick={closeMenu}>Services</Link>
+          <Link to="/work" onClick={closeMenu}>Work</Link>
+          <Link to="/about" onClick={closeMenu}>About</Link>
+          <Link to="/contact" onClick={closeMenu}>Contact</Link>
           <a className="mobile-nav-cta" href={waLink(data.brand.whatsapp, "Hi DigiSky, I want to start a project.")} target="_blank" rel="noreferrer">Start a project <CtaArrow/></a>
         </nav>
         <div className="header-actions">
@@ -1628,12 +1649,13 @@ function AdminPanel({ data, setData, onClose }) {
   const [saving, setSaving] = useState(false);
   const [toast, setToast] = useState(null);
   const [navQuery, setNavQuery] = useState("");
+  const [selectedPage, setSelectedPage] = useState("services");
   const flash = (msg, ok = true) => { setToast({ msg, ok }); window.setTimeout(() => setToast(null), 3400); };
 
   const update = (path, value) => setDraft(prev => {
     const next = JSON.parse(JSON.stringify(prev));
     let obj = next;
-    path.slice(0, -1).forEach(k => obj = obj[k]);
+    path.slice(0, -1).forEach(k => { if (!obj[k] || typeof obj[k] !== "object") obj[k] = {}; obj = obj[k]; });
     obj[path[path.length - 1]] = value;
     return next;
   });
@@ -1724,11 +1746,11 @@ function AdminPanel({ data, setData, onClose }) {
         ...draft,
         projects: draft.projects.map(normalizeProjectThumbnail),
       };
-      await saveData(next);
+      const saveResult = await saveData(next);
       setDraft(next);
       setData(next);
       setJsonValue(JSON.stringify(next, null, 2));
-      flash("Saved — your website is updated.");
+      flash(saveResult?.remoteSaved ? "Saved — your website is updated everywhere." : "Saved on this browser. Connect Supabase write access to publish for everyone.", Boolean(saveResult?.remoteSaved));
       const changedAutomaticUrls = new Set(next.projects
         .filter(project => project.thumbnail_source !== "manual" && data.projects.some(previous =>
           String(previous.id) === String(project.id) && previous.url !== project.url
@@ -1880,8 +1902,9 @@ function AdminPanel({ data, setData, onClose }) {
   const reset = async () => {
     if (!window.confirm("Reset all website content to the default content?")) return;
     try {
-      await saveData(DEFAULT_DATA);
+      const resetResult = await saveData(DEFAULT_DATA);
       localStorage.removeItem("digisky_data");
+      if (resetResult?.remoteSaved) localStorage.removeItem("digisky_local_override");
       const fresh = {
         ...JSON.parse(JSON.stringify(DEFAULT_DATA)),
         projects: DEFAULT_DATA.projects.map((project, index) => normalizeProjectThumbnail(project, index)),
@@ -1925,7 +1948,7 @@ function AdminPanel({ data, setData, onClose }) {
   const tryClose = () => { if (dirty && !window.confirm("You have unsaved changes. Leave without saving?")) return; onClose(); };
   const NAV = [
     ["Start", [["overview","Overview","◈"]]],
-    ["Page", [["layout","Sections & order","☰"],["hero","Hero & brand","✦"],["copy","Headings & text","T"],["stats","Numbers","#"],["trust","Brand names","∞"]]],
+    ["Page", [["pages","All pages editor","▤"],["layout","Sections & order","☰"],["hero","Hero & brand","✦"],["copy","Headings & text","T"],["stats","Numbers","#"],["trust","Brand names","∞"]]],
     ["Content", [["work","Projects","↗"],["categories","Portfolio categories","◉"],["services","Services","◎"],["shopify","Shopify","S"],["why","Why DigiSky","✓"],["pricing","Pricing","₹"],["about","About","A"],["process","Process","01"],["reviews","Client notes","★"]]],
     ["Site", [["footer","Footer & contact","▣"],["advanced","Advanced (JSON)","{}"]]],
   ];
@@ -1960,6 +1983,8 @@ function AdminPanel({ data, setData, onClose }) {
       <div className="adm-scroll"><div className="adm-page">
       {tab === "overview" && <div className="admin-dashboard"><div className="admin-welcome"><span className="tag-chip">LIVE WEBSITE</span><h3>Control every part of your website.</h3><p>Reorder or hide sections, edit every heading and paragraph, manage projects and pricing. Press Ctrl/⌘ + S to save at any time.</p><div className="adm-welcome-actions"><button className="adm-save adm-save-lg" onClick={save} disabled={saving || !dirty}>{saving ? "Saving…" : "Save changes"}</button><a className="adm-ghost-dark" href="/" target="_blank" rel="noreferrer">Open live site ↗</a></div></div><div className="admin-stat-grid"><div><strong>{draft.projects?.length || 0}</strong><span>Projects</span></div><div><strong>{draft.layout.order.filter(id=>!draft.layout.hidden[id]).length}/{draft.layout.order.length}</strong><span>Sections visible</span></div><div><strong>{draft.services?.length || 0}</strong><span>Core services</span></div><div><strong>{draft.testimonials?.length || 0}</strong><span>Client notes</span></div></div><div className="admin-quick-grid">{[["layout","Sections & order","Show, hide and reorder page sections"],["copy","Headings & text","Every section heading, FAQ and CTA"],["work","Projects","Portfolio cards, links & thumbnails"],["hero","Hero & brand","Headline, images and brand details"],["pricing","Pricing","Package, price and features"],["advanced","Advanced (JSON)","Edit any stored value directly"]].map(([id,t,d])=><button key={id} onClick={()=>setTab(id)}><b>{t}</b><span>{d}</span><i>↗</i></button>)}</div></div>}
 
+      {tab === "pages" && <><div className="admin-section-title"><span>▤</span><div><h3>All pages editor</h3><p>Select any website page and edit its hero, page content, FAQs and SEO details. Changes are saved with the main website content.</p></div></div><div className="page-manager-select"><label>Choose page<select value={selectedPage} onChange={e=>setSelectedPage(e.target.value)}>{[ ["home","Home"],["services","Services"],["work","Work / Portfolio"],["about","About"],["contact","Contact"],["services/shopify-development","Shopify Development"],["services/shopify-store-design","Shopify Store Design"],["services/shopify-theme-customization","Shopify Theme Customization"],["services/shopify-website-redesign","Shopify Website Redesign"],["services/shopify-seo","Shopify SEO"],["services/wordpress-websites","WordPress Websites"],["services/custom-web-development","Custom Development"],["services/website-redesign","Website Redesign"],["services/ecommerce-development","Ecommerce Development"],["services/seo-services","SEO Services"],["services/digital-marketing","Digital Marketing"],["services/social-media-marketing","Social Media Marketing"],["services/google-ads","Google Ads"],["services/meta-ads","Meta Ads"]].map(([v,l])=><option value={v} key={v}>{l}</option>)}</select></label><a href={selectedPage === "home" ? "/" : `/${selectedPage}`} target="_blank" rel="noreferrer">Preview page ↗</a></div>{field("Small label / eyebrow",["pageContent",selectedPage,"eyebrow"])}{field("Main page heading",["pageContent",selectedPage,"title"],"textarea")}{field("Introduction / description",["pageContent",selectedPage,"intro"],"textarea")}<div className="admin-subtitle">Page content (for service detail pages)</div><p className="admin-help">Add one item per line. Leave blank to keep the current default content.</p>{field("What this service includes — one per line",["pageContent",selectedPage,"pointsText"],"textarea")}{field("Project deliverables — one per line",["pageContent",selectedPage,"deliverablesText"],"textarea")}{field("FAQs — one question per line",["pageContent",selectedPage,"faqsText"],"textarea")}<div className="admin-subtitle">SEO settings</div>{field("SEO page title",["pageContent",selectedPage,"seoTitle"])}{field("SEO meta description",["pageContent",selectedPage,"seoDescription"],"textarea")}<p className="admin-help">For service pages, lists and FAQs are edited in the structured editor below when saved as JSON via Advanced. Hero and SEO fields are fully editable here.</p></>}
+
       {tab === "layout" && <><div className="admin-section-title"><span>☰</span><div><h3>Sections & order</h3><p>Turn sections on or off and move them up or down. The live site follows this order exactly.</p></div></div><div className="adm-sec-list">{sectionRows}</div></>}
 
       {tab === "copy" && <><div className="admin-section-title"><span>T</span><div><h3>Headings & text</h3><p>Edit the tag, heading and description of every section, plus the FAQ, ticker strip and final call-to-action.</p></div></div>
@@ -1975,7 +2000,7 @@ function AdminPanel({ data, setData, onClose }) {
         {listRows(["hero","trustItems"],"Hero checklist")}
       </>}
 
-      {tab === "hero" && <><div className="admin-section-title"><span>01</span><div><h3>Hero & brand</h3><p>Control the first impression and the header brand information.</p></div></div>{field("Brand name",["brand","name"])}{field("Tagline",["brand","tagline"])}{field("Hero kicker",["hero","kicker"])}{field("Hero title — line 1",["hero","titleA"])}{field("Hero title — line 2",["hero","titleB"])}{field("Hero title — line 3",["hero","titleC"])}{field("Hero description",["hero","description"],"textarea")}<div className="admin-subtitle">Hero images</div><div className="hero-image-admin-grid">{(draft.hero.images || []).map((image,index)=><div className="hero-image-admin" key={index}><strong>Image {index+1}</strong><div className="thumbnail-upload"><label className="thumbnail-upload-button">{image?"Change image":"Upload image"}<input type="file" accept="image/*" onChange={e=>{const file=e.target.files?.[0];if(file)handleHeroImageUpload(index,file);e.target.value=""}}/></label>{image&&<button className="delete-feature" onClick={()=>update(["hero","images",index],"")}>Remove</button>}</div>{image&&<a className="thumbnail-preview" href={image} target="_blank" rel="noreferrer"><img src={image} alt="Hero"/><span>View image</span></a>}</div>)}</div></>}
+      {tab === "hero" && <><div className="admin-section-title"><span>01</span><div><h3>Hero & brand</h3><p>Control the first impression and the header brand information.</p></div></div>{field("Brand name",["brand","name"])}{field("Tagline",["brand","tagline"])}{field("Hero kicker",["hero","kicker"])}{field("Hero title — line 1",["hero","titleA"])}{field("Hero title — line 2",["hero","titleB"])}{field("Hero title — line 3",["hero","titleC"])}{field("Hero description",["hero","description"],"textarea")}<div className="admin-subtitle">Right-side visual — all text is editable</div><div className="admin-two-col">{field("Browser card URL",["hero","visualUrl"])}{field("Code card label",["hero","visualCode"])}{field("Project counter",["hero","visualCounter"])}{field("Counter caption",["hero","visualCaption"])}</div><div className="admin-subtitle">Hero images</div><div className="hero-image-admin-grid">{(draft.hero.images || []).map((image,index)=><div className="hero-image-admin" key={index}><strong>Image {index+1}</strong><div className="thumbnail-upload"><label className="thumbnail-upload-button">{image?"Change image":"Upload image"}<input type="file" accept="image/*" onChange={e=>{const file=e.target.files?.[0];if(file)handleHeroImageUpload(index,file);e.target.value=""}}/></label>{image&&<button className="delete-feature" onClick={()=>update(["hero","images",index],"")}>Remove</button>}</div>{image&&<a className="thumbnail-preview" href={image} target="_blank" rel="noreferrer"><img src={image} alt="Hero"/><span>View image</span></a>}</div>)}</div></>}
 
       {tab === "stats" && <><div className="admin-section-title"><span>02</span><div><h3>Numbers & proof</h3><p>Edit the four proof cards shown in “The numbers don’t lie”.</p></div></div>{field("Section tag",["proof","tag"])}{field("Heading",["proof","title"])}{field("Description",["proof","description"],"textarea")}<div className="admin-proof-editor">{[0,1,2,3].map(i=><div className="admin-repeat-card" key={i}><div className="admin-repeat-top"><b>0{i+1}</b></div><input placeholder="Big value" value={draft.proof.values?.[i]||""} onChange={e=>update(["proof","values",i],e.target.value)}/><input placeholder="Card label" value={draft.proof.labels?.[i]||""} onChange={e=>update(["proof","labels",i],e.target.value)}/></div>)}</div></>}
 
@@ -2426,19 +2451,23 @@ function App() {
   const layout = data.layout;
   const sectionNodes = {
     hero: (
-      <section className="hero section">
+      <section className="hero section hero-editorial">
           <div className="hero-copy">
-            <span className="hero-kicker">✦ {data.hero.kicker}</span>
-            <h1>{data.hero.titleA}<br/>{data.hero.titleB}<br/>{data.hero.titleC}</h1>
-            <p>{data.hero.description}</p>
+            <span className="hero-kicker"><i aria-hidden="true"/> INDEPENDENT DIGITAL STUDIO <b>·</b> INDIA</span>
+            <h1>We build digital<br/>experiences that<br/><em>move brands</em> forward.</h1>
+            <p>Shopify, WordPress and custom digital experiences for ambitious brands that want to grow online.</p>
             <div className="hero-actions">
-              <a className="pill-button" href={waLink(data.brand.whatsapp, "Hi DigiSky, I want to start a project.")} target="_blank" rel="noreferrer">Start a project</a>
-              <button className="text-link" onClick={()=>document.getElementById("work")?.scrollIntoView({behavior:"smooth"})}>View our work</button>
-              <Link className="text-link" to="/services/shopify-development">Shopify website development</Link>
+              <button className="text-link hero-work-link" onClick={()=>document.getElementById("work")?.scrollIntoView({behavior:"smooth"})}>Explore selected work <CtaArrow/></button>
             </div>
-            <div className="hero-trust">{(data.hero.trustItems || ["Website development","Shopify & e-commerce","Conversion-focused marketing"]).map(item=><span key={item}><CheckIcon/>{item}</span>)}</div>
+            <div className="hero-proof-note"><strong>{data.stats?.[0]?.[0] || "31+"}</strong><span>Projects delivered<br/>with care & purpose</span></div>
           </div>
-          <div className="hero-visual"><HeroShowcase projects={projects} heroImages={data.hero.images || [data.hero.image || "", "", ""]} /></div>
+          <div className="hero-visual hero-graphic" aria-label="DigiSky design and development studio">
+            <div className="hero-graphic-grid"/><div className="hero-orb hero-orb-one"/><div className="hero-orb hero-orb-two"/><div className="hero-orb hero-orb-three"/>
+            <div className="hero-browser-card"><div className="hero-browser-top"><i/><i/><i/><span>{data.hero?.visualUrl || "digisky.info"}</span></div><div className="hero-browser-body"><div className="hero-browser-mark">DS<span>↗</span></div><div className="hero-browser-lines"><i/><i/><i/></div><div className="hero-browser-button"/></div></div>
+            <div className="hero-code-card"><span>{data.hero?.visualCode || "BUILD / DESIGN / GROW"}</span><b>&lt;/&gt;</b><div/><div/><div/></div>
+            <div className="hero-stat-card"><strong>{data.hero?.visualCounter || data.stats?.[0]?.[0] || "31+"}</strong><span>{(data.hero?.visualCaption || "PROJECTS DELIVERED").split(" ").map((word,index)=><React.Fragment key={index}>{word}{index < (data.hero?.visualCaption || "PROJECTS DELIVERED").split(" ").length-1 ? " " : ""}</React.Fragment>)}</span><b>↗</b></div>
+            <span className="hero-spark hero-spark-one">✳</span><span className="hero-spark hero-spark-two">✳</span>
+          </div>
         </section>
     ),
     marquee: (
@@ -2447,9 +2476,9 @@ function App() {
     work: (
       <section id="work" className="wk" aria-labelledby="work-title">
           <div className="wk-inner">
-            <div className="wk-head">
-              <div><span className="tag-chip">{copy.work.tag}</span><h2 id="work-title">{copy.work.title}</h2></div>
-              <p>{copy.work.text}</p>
+            <div className="wk-head wk-head-editorial">
+              <div><span className="tag-chip"><i/> SELECTED WORK</span><h2 id="work-title">Projects<br/><em>we’re proud of.</em></h2></div>
+              <div className="wk-head-side"><p>{copy.work.text}</p><span>BUILT WITH CREATIVITY, CODE & STRATEGY</span></div>
             </div>
             <div className="wk-filters" role="group" aria-label="Filter projects by category">
               {filterOptions.map(option => <button key={option.name} type="button" className="wk-filter" aria-pressed={effectiveFilter === option.name} onClick={()=>{ setActiveFilter(option.name); setShowAll(false); }}>{option.name}<span>{option.count}</span></button>)}
@@ -2534,7 +2563,7 @@ function App() {
           <div className="footer-bottom"><span>&copy; 2026 DigiSky. All rights reserved.</span><span>Built by DigiSky</span></div>
         </div>
       </footer>
-      <DigiSkyAssistant data={data} />
+      <FloatingWhatsApp data={data} />
       <BackToTop />
     </div>
   );
