@@ -76,11 +76,11 @@ const DEFAULT_DATA = {
 
 const PAGE_METADATA = {
   home: {
-    title: "DigiSky | Web Design & Development Studio",
-    description: "DigiSky designs and develops Shopify stores, WordPress websites, custom digital experiences and premium website redesigns.",
+    title: "DigiSky | Shopify, WordPress & Website Development",
+    description: "DigiSky is an India-based web design and development studio building Shopify stores, WordPress websites and custom digital experiences for growing brands.",
     canonical: "https://www.digisky.info/",
-    ogTitle: "DigiSky | Web Design & Development Studio",
-    ogDescription: "DigiSky designs and develops Shopify stores, WordPress websites, custom digital experiences and premium website redesigns.",
+    ogTitle: "DigiSky | Shopify, WordPress & Website Development",
+    ogDescription: "DigiSky builds Shopify stores, WordPress websites and custom digital experiences for growing brands in India and worldwide.",
     ogImage: "https://www.digisky.info/portfolio-reference.png"
   },
   services: {
@@ -92,19 +92,19 @@ const PAGE_METADATA = {
     ogImage: "https://www.digisky.info/portfolio-reference.png"
   },
   "services/shopify-development": {
-    title: "Shopify Development & Store Builds | DigiSky",
-    description: "DigiSky provides Shopify website development for brands that need a custom Shopify store, thoughtful integrations and a clear path from product discovery to checkout.",
+    title: "Shopify Website Development Company in India | DigiSky",
+    description: "DigiSky builds Shopify websites for Indian and global brands, including store setup, custom themes, integrations and responsive, SEO-ready user experiences.",
     canonical: "https://www.digisky.info/services/shopify-development",
-    ogTitle: "Shopify Development Company | DigiSky",
-    ogDescription: "Custom Shopify development, theme customization, store setup and optimization for growth-focused ecommerce brands.",
+    ogTitle: "Shopify Website Development Company in India | DigiSky",
+    ogDescription: "Custom Shopify store setup, theme development and integrations for growing ecommerce brands.",
     ogImage: "https://www.digisky.info/portfolio-reference.png",
     ogImageAlt: "DigiSky portfolio of Shopify stores and e-commerce websites",
     sectionHeadings: ["Shopify development services", "Shopify store development deliverables", "Shopify development FAQs"],
-    heading: "Shopify development company built for growth.",
-    intro: "DigiSky is a Shopify development partner for brands that need a store built around their products and customers. Our Shopify developers shape storefronts, integrations and shopping journeys to make product discovery and checkout clear.",
-    highlights: ["Custom Shopify storefronts", "Theme customization & section builds", "Responsive ecommerce UX", "Product, collection and navigation setup", "SEO & speed improvements"],
-    deliverables: ["Store architecture & homepage structure", "Shopify theme customization and section builds", "Product and collection setup", "Payment, shipping and app integrations", "Analytics-ready launch and post-launch support"],
-    faqs: [{ q: "What does a Shopify development project include?", a: "Scope usually includes storefront design, theme customization, product configuration, collection structure, navigation, mobile UX, app integrations and launch support tailored to the brand." }, { q: "Do you work with businesses in India?", a: "Yes. DigiSky works with ecommerce brands and startups across India and beyond on Shopify builds and optimization projects." }, { q: "Can you customize an existing Shopify theme?", a: "Yes. We can update an existing theme, build custom sections and improve layout, speed and conversion flow without starting from scratch when it is the better fit." }],
+    heading: "Shopify website development for growing brands.",
+    intro: "DigiSky plans, designs and develops Shopify websites for brands in India and worldwide. From store setup and custom theme development to product architecture, app integrations and responsive shopping experiences, we build around your products and customers.",
+    highlights: ["Shopify store setup and configuration", "Custom Shopify theme development", "Theme customization and bespoke sections", "Product, collection and navigation setup", "Responsive UX and SEO-ready foundations"],
+    deliverables: ["Store architecture and page planning", "Shopify theme setup, customization or development", "Product, collection and navigation configuration", "Payment, shipping and app integrations", "Launch testing and post-launch support"],
+    faqs: [{ q: "What is included in Shopify website development?", a: "A Shopify website project can include store setup, theme design or customization, product and collection structure, navigation, app integrations, responsive checks and launch support. Scope is tailored to your requirements." }, { q: "Do you develop Shopify websites for businesses in India?", a: "Yes. DigiSky works with businesses in India and worldwide on Shopify store development and ecommerce improvements." }, { q: "Can you customize my existing Shopify theme?", a: "Yes. We can improve an existing Shopify theme with custom sections, styling and user-experience updates when a full rebuild is not needed." }, { q: "Does Shopify website development include SEO?", a: "We build SEO-ready foundations such as clear page structure, editable metadata, mobile-friendly layouts and crawlable navigation. Ongoing SEO strategy can be scoped separately." }],
     related: [
       { to: "/services/shopify-store-design", label: "Shopify store design" },
       { to: "/services/shopify-theme-customization", label: "Shopify theme customization" },
@@ -179,19 +179,19 @@ const PAGE_METADATA = {
     ]
   },
   "services/shopify-seo": {
-    title: "Shopify SEO Services | DigiSky",
-    description: "DigiSky provides Shopify SEO services to improve product discoverability, collection ranking and technical optimization for ecommerce growth.",
+    title: "Shopify SEO Services in India | DigiSky",
+    description: "Improve Shopify search visibility with technical SEO, product and collection optimization, metadata and internal linking from DigiSky.",
     canonical: "https://www.digisky.info/services/shopify-seo",
     ogTitle: "Shopify SEO Services | DigiSky",
     ogDescription: "Shopify SEO, technical optimization and content improvements to help stores become easier to find and easier to buy from.",
     ogImage: "https://www.digisky.info/portfolio-reference.png",
     ogImageAlt: "DigiSky e-commerce portfolio for Shopify SEO and storefront optimization",
     sectionHeadings: ["Shopify SEO strategy", "Shopify SEO service deliverables", "Shopify SEO FAQs"],
-    heading: "Shopify SEO services that help stores get found.",
-    intro: "Search visibility matters for ecommerce brands that rely on product discovery and organic traffic. DigiSky supports Shopify SEO with technical, on-page and content-driven improvements designed around the store's real commercial goals.",
+    heading: "Shopify SEO services for product discovery.",
+    intro: "DigiSky helps Shopify stores build stronger organic search foundations through technical SEO, product and collection page optimization, metadata, internal links and useful content aligned with how customers search.",
     highlights: ["Technical SEO fixes", "Collection and product page optimization", "Keyword-aligned content structure", "Internal linking and crawlability support", "Improved page experience"],
     deliverables: ["Technical SEO review", "Collection page and product page optimization", "Metadata and content structure improvements", "Internal linking guidance", "Shopify performance and crawlability support"],
-    faqs: [{ q: "Does Shopify SEO include technical fixes?", a: "Yes. Technical structure, crawlability, internal linking, metadata and faster page experiences are all relevant parts of ecommerce SEO strategy." }, { q: "Can SEO improvements work alongside design and development?", a: "Absolutely. Good Shopify SEO is strongest when it is built alongside how the store is structured, how products are organized and how shoppers browse." }],
+    faqs: [{ q: "What is included in Shopify SEO services?", a: "Shopify SEO can include a technical review, product and collection page optimization, metadata improvements, internal linking and content recommendations based on your products and search intent." }, { q: "Can Shopify SEO improve product discoverability?", a: "Clear product information, well-organized collections and crawlable internal links can help search engines understand your store and help shoppers find relevant products." }, { q: "Can SEO improvements work alongside Shopify development?", a: "Yes. Planning SEO alongside store structure and development helps establish clear URLs, page hierarchy, metadata and mobile-friendly experiences from the start." }],
     related: [
       { to: "/services/shopify-development", label: "Shopify development" },
       { to: "/services/shopify-website-redesign", label: "Shopify website redesign" },
@@ -220,17 +220,17 @@ const PAGE_METADATA = {
     ]
   },
   "services/wordpress-websites": {
-    title: "WordPress Website Design & Development | DigiSky",
-    description: "Flexible WordPress websites designed and developed around your brand, content and business requirements.",
+    title: "WordPress Website Development Company in India | DigiSky",
+    description: "DigiSky builds WordPress websites for businesses with custom design, responsive development, easy content management, WooCommerce and SEO-ready foundations.",
     canonical: "https://www.digisky.info/services/wordpress-websites",
-    ogTitle: "WordPress Websites | DigiSky",
-    ogDescription: "Content-friendly WordPress websites with thoughtful design, responsive development and room to grow.",
+    ogTitle: "WordPress Website Development | DigiSky",
+    ogDescription: "Custom WordPress design and development, content setup and WooCommerce options for growing businesses.",
     ogImage: "https://www.digisky.info/portfolio-reference.png",
-    heading: "WordPress websites made around your business.",
-    intro: "Flexible, content-friendly websites designed around how your business actually runs. DigiSky brings together considered layouts, easy-to-manage content and responsive development.",
-    highlights: ["Custom WordPress website design", "Responsive pages for mobile and desktop", "Content structure that is easy to manage", "WooCommerce options when online selling is needed", "Performance-minded development"],
+    heading: "WordPress website development for growing businesses.",
+    intro: "DigiSky designs and develops WordPress websites around your business, content and customers. Get a responsive custom design, an easy-to-manage content structure and room to add features as your needs grow.",
+    highlights: ["Custom WordPress website design and development", "Responsive pages for mobile, tablet and desktop", "Manageable pages and content structure", "WooCommerce setup for online stores", "On-page SEO and performance foundations"],
     deliverables: ["Website structure and page planning", "Custom visual design and WordPress build", "Responsive layouts and navigation", "Content setup and essential integrations", "Testing and launch support"],
-    faqs: [{ q: "Can I update my WordPress website myself?", a: "Yes. We structure the site so you can manage regular content updates through WordPress." }, { q: "Can you build a WordPress online store?", a: "Yes. WooCommerce can be used when your project needs product pages, cart and checkout functionality." }],
+    faqs: [{ q: "Can I update my WordPress website myself?", a: "Yes. We configure pages and content so your team can make routine updates through the WordPress dashboard." }, { q: "Can you build an ecommerce website with WordPress?", a: "Yes. WooCommerce can add product pages, cart and checkout when your project needs online selling." }, { q: "Are WordPress websites built with SEO in mind?", a: "We can structure pages with clear headings, descriptive metadata, mobile-friendly layouts and crawlable navigation. Rankings depend on many factors, so no specific position is guaranteed." }],
     related: [{ to: "/services/custom-web-development", label: "Custom development" }, { to: "/services/website-redesign", label: "Website redesigns" }, { to: "/contact", label: "Contact DigiSky" }]
   },
   "services/website-redesign": {
@@ -248,17 +248,17 @@ const PAGE_METADATA = {
     related: [{ to: "/services/shopify-development", label: "Shopify stores" }, { to: "/services/wordpress-websites", label: "WordPress websites" }, { to: "/contact", label: "Contact DigiSky" }]
   },
   "services/custom-web-development": {
-    title: "Custom Website Development Agency | DigiSky",
-    description: "DigiSky builds custom website development solutions for brands that need flexibility, cleaner user experience and a digital presence designed around their business goals.",
+    title: "Website Development Company in India | DigiSky",
+    description: "DigiSky plans and builds responsive business websites with custom design, clear user journeys, integrations and SEO-ready technical foundations.",
     canonical: "https://www.digisky.info/services/custom-web-development",
-    ogTitle: "Custom Web Development | DigiSky",
-    ogDescription: "Custom website development for businesses that need tailored user experiences, clearer messaging and better digital performance.",
+    ogTitle: "Website Development Services | DigiSky",
+    ogDescription: "Custom website design and development for businesses that need a responsive, easy-to-use online presence.",
     ogImage: "https://www.digisky.info/portfolio-reference.png",
-    heading: "Custom web development without the template limit.",
-    intro: "When a business needs more than a standard template, custom development creates room for more flexibility, tailored flows and a clearer digital strategy. DigiSky focuses on clean execution and user experience that supports business objectives.",
-    highlights: ["Custom UX and front-end builds", "Flexible, scalable pages and flows", "Business-specific functionality", "Fast and responsive experiences", "Clear conversion opportunities"],
-    deliverables: ["Custom website architecture", "Responsive front-end implementation", "Business-specific sections and interactions", "Performance monitoring and iterative improvements", "Launch and optimization support"],
-    faqs: [{ q: "When is custom web development a better fit than a template?", a: "When the business has a more specific experience, conversion flow or technical requirement than a standard setup can comfortably support." }, { q: "Can custom websites be built to grow over time?", a: "Yes. A custom foundation can be structured with long-term expansion in mind without forcing the business to rebuild the entire experience later." }],
+    heading: "Website development built around your business.",
+    intro: "DigiSky provides website development for businesses that need more than an off-the-shelf template. We plan the structure, design responsive pages and build the features and integrations your customers need to take the next step.",
+    highlights: ["Business website design and development", "Responsive layouts for mobile and desktop", "Clear navigation and conversion paths", "Custom features and third-party integrations", "Performance and technical SEO foundations"],
+    deliverables: ["Project discovery and website architecture", "Custom page design and responsive development", "Business-specific features and integrations", "On-page structure and technical launch checks", "Testing, handover and ongoing improvements"],
+    faqs: [{ q: "What does a website development company do?", a: "A website development partner helps plan, design and build pages and features around your business goals, then tests the site before launch." }, { q: "Do you build custom business websites?", a: "Yes. DigiSky builds responsive websites with tailored layouts, functionality and integrations based on the project scope." }, { q: "Is SEO included in website development?", a: "Development can include SEO-ready foundations such as semantic page structure, mobile usability, metadata support and crawlable links. Ongoing content and SEO campaigns are separate scopes." }],
     related: [
       { to: "/services/ecommerce-development", label: "Ecommerce website development" },
       { to: "/services/seo-services", label: "SEO services" },
@@ -499,9 +499,10 @@ function StructuredData({ pageKey }) {
   const organization = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://www.digisky.info/#organization",
     name: "DigiSky",
     url: "https://www.digisky.info/",
-    description: "Digital marketing, Shopify website development and e-commerce agency.",
+    description: "Web design and development studio for Shopify, WordPress and custom business websites.",
     founder: { "@type": "Person", name: "Devendra" },
     email: "mailto:team.digisky@gmail.com",
     logo: "https://www.digisky.info/logo.png",
@@ -528,11 +529,42 @@ function StructuredData({ pageKey }) {
         }))
       }
     : null;
+  const serviceNames = {
+    "services/shopify-development": "Shopify website development",
+    "services/shopify-seo": "Shopify SEO services",
+    "services/wordpress-websites": "WordPress website development",
+    "web-development": "Website development"
+  };
+  const service = serviceNames[pageKey]
+    ? {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        name: serviceNames[pageKey],
+        serviceType: serviceNames[pageKey],
+        description: page.description,
+        provider: { "@id": "https://www.digisky.info/#organization" },
+        areaServed: ["India", "Worldwide"],
+        url: page.canonical
+      }
+    : null;
+  const breadcrumb = service
+    ? {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://www.digisky.info/" },
+          { "@type": "ListItem", position: 2, name: "Services", item: "https://www.digisky.info/services" },
+          { "@type": "ListItem", position: 3, name: service.name, item: page.canonical }
+        ]
+      }
+    : null;
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }} />
+      {service && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(service) }} />}
+      {breadcrumb && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />}
       {faqPage && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPage) }} />}
     </>
   );
@@ -561,14 +593,16 @@ function PageHeroVisual({ variant = "services" }) {
     "shopify-development": { tag: "ECOMMERCE", title: "A store built to sell.", chips: ["PRODUCTS", "CART", "CHECKOUT"], mark: "S" },
     "wordpress-websites": { tag: "WORDPRESS", title: "Content with room to grow.", chips: ["PAGES", "STORIES", "CONTROL"], mark: "W" },
     "custom-web-development": { tag: "DEVELOPMENT", title: "Made beyond templates.", chips: ["CODE", "SYSTEMS", "SPEED"], mark: "{ }" },
+    "web-development": { tag: "DEVELOPMENT", title: "Made for your business.", chips: ["DESIGN", "FUNCTION", "GROWTH"], mark: "{ }" },
     "website-redesign": { tag: "REDESIGN", title: "A sharper first impression.", chips: ["CLARITY", "CRAFT", "CONVERSION"], mark: "↗" }
   };
-  const service = serviceMap[variant] || serviceMap["shopify-development"];
-  if (variant === "work" || variant === "portfolio") return <div className="inner-page-hero-visual art-work" aria-label="A preview of selected DigiSky projects"><div className="work-art-caption">SELECTED DIGITAL BUILDS <b>2024—26</b></div><div className="work-art-window work-art-back"><span>01 / ECOMMERCE</span><strong>Everyday<br/><em>essentials.</em></strong><i/></div><div className="work-art-window work-art-front"><span>02 / BRAND EXPERIENCE</span><strong>Made to<br/><em>stand out.</em></strong><div className="work-art-bars"><i/><i/><i/></div></div><div className="work-art-index">01 <span>—</span> 34</div><div className="work-art-stamp">REAL<br/>WORK<span>↗</span></div></div>;
-  if (variant === "about") return <div className="inner-page-hero-visual art-about" aria-label="DigiSky approach: think, make and move forward"><div className="about-art-ring ring-a"/><div className="about-art-ring ring-b"/><div className="about-art-center"><span>OUR POINT OF VIEW</span><strong>Think<br/><em>different.</em></strong><b>✳</b></div><div className="about-art-word word-a">THINK</div><div className="about-art-word word-b">MAKE</div><div className="about-art-word word-c">MOVE</div><div className="about-art-note">SMALL STUDIO · BIG INTENT</div></div>;
-  if (variant === "contact") return <div className="inner-page-hero-visual art-contact" aria-label="Contact DigiSky to discuss a project"><div className="contact-art-glow"/><div className="contact-art-card"><div className="contact-art-top"><i/><i/><i/><span>NEW CONVERSATION</span></div><div className="contact-art-message"><small>DIGISKY TEAM</small><strong>Good ideas<br/>start with a <em>hello.</em></strong></div><div className="contact-art-reply">Tell us what you're planning <b>↗</b></div></div><div className="contact-art-orbit orbit-a"/><div className="contact-art-orbit orbit-b"/><span className="contact-art-side">LET'S MAKE IT HAPPEN</span></div>;
-  if (variant === "services") return <div className="inner-page-hero-visual art-services" aria-label="Four DigiSky digital services"><div className="services-art-heading"><span>THE RIGHT TOOLS</span><strong>One studio.<br/><em>Four ways forward.</em></strong></div><div className="services-art-card card-shopify"><b>01</b><span>ECOMMERCE</span><strong>Shopify stores</strong><i>↗</i></div><div className="services-art-card card-wordpress"><b>02</b><span>WEBSITES</span><strong>WordPress</strong><i>✳</i></div><div className="services-art-card card-custom"><b>03</b><span>DEVELOPMENT</span><strong>Custom code</strong><i>{ }</i></div><div className="services-art-card card-redesign"><b>04</b><span>CONVERSION</span><strong>Redesigns</strong><i>↗</i></div><div className="services-art-orbit"/></div>;
-  return <div className={`inner-page-hero-visual art-service art-${variant}`} aria-label={`${service.tag} service visual`}><div className="service-art-grid"/><div className="service-art-main"><span>{service.tag} / DIGISKY</span><strong>{service.title}</strong><b>{service.mark}</b></div><div className="service-art-chips">{service.chips.map((chip,index)=><span key={chip}><i>0{index+1}</i>{chip}<b>↗</b></span>)}</div><div className="service-art-orbit"/><div className="service-art-foot">DESIGNED WITH INTENT · BUILT TO LAST</div></div>;
+  const visualVariant = variant.startsWith("services/") ? variant.slice("services/".length) : variant;
+  const service = serviceMap[visualVariant] || serviceMap["shopify-development"];
+  if (visualVariant === "work" || visualVariant === "portfolio") return <div className="inner-page-hero-visual art-work" aria-label="A preview of selected DigiSky projects"><div className="work-art-caption">SELECTED DIGITAL BUILDS <b>2024—26</b></div><div className="work-art-window work-art-back"><span>01 / ECOMMERCE</span><strong>Everyday<br/><em>essentials.</em></strong><i/></div><div className="work-art-window work-art-front"><span>02 / BRAND EXPERIENCE</span><strong>Made to<br/><em>stand out.</em></strong><div className="work-art-bars"><i/><i/><i/></div></div><div className="work-art-index">01 <span>—</span> 34</div><div className="work-art-stamp">REAL<br/>WORK<span>↗</span></div></div>;
+  if (visualVariant === "about") return <div className="inner-page-hero-visual art-about" aria-label="DigiSky approach: think, make and move forward"><div className="about-art-ring ring-a"/><div className="about-art-ring ring-b"/><div className="about-art-center"><span>OUR POINT OF VIEW</span><strong>Think<br/><em>different.</em></strong><b>✳</b></div><div className="about-art-word word-a">THINK</div><div className="about-art-word word-b">MAKE</div><div className="about-art-word word-c">MOVE</div><div className="about-art-note">SMALL STUDIO · BIG INTENT</div></div>;
+  if (visualVariant === "contact") return <div className="inner-page-hero-visual art-contact" aria-label="Contact DigiSky to discuss a project"><div className="contact-art-glow"/><div className="contact-art-card"><div className="contact-art-top"><i/><i/><i/><span>NEW CONVERSATION</span></div><div className="contact-art-message"><small>DIGISKY TEAM</small><strong>Good ideas<br/>start with a <em>hello.</em></strong></div><div className="contact-art-reply">Tell us what you're planning <b>↗</b></div></div><div className="contact-art-orbit orbit-a"/><div className="contact-art-orbit orbit-b"/><span className="contact-art-side">LET'S MAKE IT HAPPEN</span></div>;
+  if (visualVariant === "services") return <div className="inner-page-hero-visual art-services" aria-label="Four DigiSky digital services"><div className="services-art-heading"><span>THE RIGHT TOOLS</span><strong>One studio.<br/><em>Four ways forward.</em></strong></div><div className="services-art-card card-shopify"><b>01</b><span>ECOMMERCE</span><strong>Shopify stores</strong><i>↗</i></div><div className="services-art-card card-wordpress"><b>02</b><span>WEBSITES</span><strong>WordPress</strong><i>✳</i></div><div className="services-art-card card-custom"><b>03</b><span>DEVELOPMENT</span><strong>Custom code</strong><i>{ }</i></div><div className="services-art-card card-redesign"><b>04</b><span>CONVERSION</span><strong>Redesigns</strong><i>↗</i></div><div className="services-art-orbit"/></div>;
+  return <div className={`inner-page-hero-visual art-service art-${visualVariant}`} aria-label={`${service.tag} service visual`}><div className="service-art-grid"/><div className="service-art-main"><span>{service.tag} / DIGISKY</span><strong>{service.title}</strong><b>{service.mark}</b></div><div className="service-art-chips">{service.chips.map((chip,index)=><span key={chip}><i>0{index+1}</i>{chip}<b>↗</b></span>)}</div><div className="service-art-orbit"/><div className="service-art-foot">DESIGNED WITH INTENT · BUILT TO LAST</div></div>;
 }
 
 function PageHero({ eyebrow = "DIGISKY STUDIO", title, intro, action = true, variant = "services" }) {
